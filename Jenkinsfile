@@ -6,7 +6,7 @@ pipeline {
             steps {
                 echo 'Cloning the git project repo'
 			    git branch: 'main', 
-				url: 'https://github.com/devopstraininghub/mindcircuit18d.git'
+				url: 'https://github.com/vijayadevops333/mindcircuit18d.git'
 				
             }
         }
