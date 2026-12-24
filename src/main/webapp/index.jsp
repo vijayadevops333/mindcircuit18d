@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>User Metadata Jenkins Tomcat Automation to test poll scm</h1>
+<h1>Pipeline script from SCM</h1>
 
 
 
