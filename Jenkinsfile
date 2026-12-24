@@ -24,7 +24,7 @@ pipeline {
                 deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
 				credentialsId: 'tomcat', 
 				path: '', 
-				url: 'http://52.23.237.126:8090/')], 
+				url: 'http://3.89.81.108:8090/')], 
 				contextPath: 'b18app', 
 				onFailure: false, 
 				war: '**/*.war'
